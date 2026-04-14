@@ -1,0 +1,13 @@
+{
+  "name": "{{PLUGIN_NAME}}",
+  "version": "0.1.0",
+  "description": "{{DESCRIPTION}}",
+  "author": {
+    "name": "{{AUTHOR_NAME}}",
+    "email": "{{AUTHOR_EMAIL}}"
+  },
+  "homepage": "https://github.com/{{GITHUB_OWNER}}/{{GITHUB_REPO}}",
+  "repository": "https://github.com/{{GITHUB_OWNER}}/{{GITHUB_REPO}}",
+  "license": "UNLICENSED",
+  "keywords": ["claude-code", "skills"]
+}

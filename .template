@@ -1,0 +1,1 @@
+This file marks the repo as the unfilled template. `scripts/validate.js` treats `{{PLACEHOLDER}}` tokens as expected while this file exists. `scripts/init.js` removes this file automatically during fork initialization.
